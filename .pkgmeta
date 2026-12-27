@@ -1,0 +1,11 @@
+# BigWigsMods/packager config.
+package-as: HardcoreAdventurersBible
+
+ignore:
+  - tests
+  - tools
+  - .luacheckrc
+
+manual-changelog:
+  filename: CHANGELOG.md
+  markup-type: markdown

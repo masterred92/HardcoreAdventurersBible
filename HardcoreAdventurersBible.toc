@@ -1,0 +1,22 @@
+## Interface: 16001, 16002
+## Title: Hardcore Adventurer's Bible
+## Notes: Survival field guide for WoW: Forever Hardcore: ruleset setup, safe gear, zone danger briefings, treasure routes and the 12 Hardcore Legacy Points.
+## Author: Kenny
+## Version: 1.0.0
+## SavedVariables: HardcoreAdventurersBibleDB
+## X-License: MIT
+## X-Website: https://github.com/masterred92/HardcoreAdventurersBible
+## IconTexture: Interface\AddOns\HardcoreAdventurersBible\media\icon
+
+Compat.lua
+Core.lua
+Ruleset.lua
+Data\SafeGear.lua
+Data\DangerZones.lua
+Data\TreasureMaps.lua
+Data\LegacyChallenges.lua
+UI\Theme.lua
+UI\Window.lua
+UI\Banner.lua
+Treasure.lua
+HardcoreAdventurersBible.lua

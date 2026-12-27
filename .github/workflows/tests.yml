@@ -1,0 +1,40 @@
+# Runs the offline checks on every push and pull request. Never packages or uploads anything.
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Blizzard UI source for the Forever client (1.60.1)
+        uses: actions/checkout@v7
+        with:
+          repository: Gethe/wow-ui-source
+          ref: 2b3f09328bec9bc7ccc08aa3a15090d0307d86ac
+          path: wow-ui
+          sparse-checkout: Interface
+          persist-credentials: false
+      - name: Blizzard UI source for the Forever PTR (1.60.2)
+        uses: actions/checkout@v7
+        with:
+          repository: Gethe/wow-ui-source
+          ref: 3b81db7609867165b32032d9bc852a4ef6add27d
+          path: wow-ui-ptr
+          sparse-checkout: Interface
+          persist-credentials: false
+      - uses: leafo/gh-actions-lua@v13.1.0
+        with:
+          luaVersion: "5.1.5"
+      - uses: leafo/gh-actions-luarocks@v6.1.1
+      - name: Install luacheck and ripgrep
+        run: luarocks install luacheck && sudo apt-get install -y ripgrep
+      - name: Syntax, lint, mock-client tests, API check against 1.60.1 and 1.60.2
+        run: sh tests/run.sh wow-ui wow-ui-ptr
