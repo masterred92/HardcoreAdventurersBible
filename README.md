@@ -1,4 +1,5 @@
 # Hardcore Adventurer's Bible (WoW: Forever) v1.0.0
+*I gotta HAB it.* Type `/hab` in game to open it.
 
 **A survival field guide for WoW: Forever Hardcore.** Plan your run before you pull: pick your ruleset, find safe gear and supplies, read a short danger briefing for each zone, follow curated treasure chest routes, and track all 12 Hardcore-only Legacy Points, including the solo elites you lose forever if you out-level them.
 
