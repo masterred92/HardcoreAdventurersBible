@@ -7,6 +7,7 @@
 ## X-License: MIT
 ## X-Website: https://github.com/masterred92/HardcoreAdventurersBible
 ## IconTexture: Interface\AddOns\HardcoreAdventurersBible\media\icon
+## X-Curse-Project-ID: 1910400
 
 Compat.lua
 Core.lua
